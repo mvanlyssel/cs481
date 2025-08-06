@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wredundant-decls -Wcast-align -Wshadow -O3 -DNDEBUG -rdynamic CMakeFiles/unit_tests.dir/unit_tests.cpp.o -o unit_tests  ../../libhomework.a ../../lib/libgtest.a 
